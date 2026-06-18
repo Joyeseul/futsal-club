@@ -22,3 +22,14 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# ===== Node / Vue (frontend) =====
+node_modules/
+dist/
+.env
+.env.local
+*.log
+
+# ===== 시크릿 / 로컬 설정 =====
+application-local.yml
+.env*
