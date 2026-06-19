@@ -33,3 +33,7 @@ dist/
 # ===== 시크릿 / 로컬 설정 =====
 application-local.yml
 .env*
+
+# ===== Gradle =====
+.gradle/
+build/
